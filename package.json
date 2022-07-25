@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node init && nuxt build",
+    "dev": "node init && nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "devDependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "nuxt": "3.0.0-rc.5"
+  }
+}
